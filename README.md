@@ -10,7 +10,7 @@
 
 Final-year BS Computer Science student · IEEE Computer Society Chair (Student Body) · Cybersecurity & Digital Forensics
 
-[Portfolio](https://devrehaann.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rehan-khan-606242404/) · [Instagram](https://www.instagram.com/cpt_.rehan) · [X](https://x.com/dev_rehann) · [TryHackMe](https://tryhackme.com/p/gtavep18)
+[Portfolio](https://devrehaann.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rehan-khan-606242404/) · [X](https://x.com/dev_rehann) · [TryHackMe](https://tryhackme.com/p/gtavep18)
 
 <br />
 
